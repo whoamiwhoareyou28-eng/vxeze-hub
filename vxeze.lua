@@ -8,8 +8,8 @@
 
 -- Espejos: si el primero no responde, prueba el siguiente.
 local SOURCES = {
+	"https://files.catbox.moe/m2m68x.lua",
 	"https://files.catbox.moe/udv0j9.lua",
-	"https://files.catbox.moe/s2lgw7.lua",
 }
 
 if type(loadstring) ~= "function" then
